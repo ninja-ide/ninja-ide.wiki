@@ -11,12 +11,13 @@
 * Be PEP8 Compliant (NINJA-IDE helps you with this!)
 * Remove trailing whitespaces and include a blank line at the end of the file (NINJA-IDE helps you with this too!)
 * Use Qt Translation for Text in the UI, for example:
-
+```
 self.tr(" text with param", "NINJA-IDE")
 # "$1" represents a parameter that is going to be included in the String
+```
 
 * If your Classes are going to emit signals, please comment that in the header of the Class like this:
-
+```
 class Editor(QPlainTextEdit, itab_item.ITabItem):
 
 ###############################################################################
@@ -30,8 +31,10 @@ class Editor(QPlainTextEdit, itab_item.ITabItem):
     openDropFile(QString)
     """
 ###############################################################################
+```
 
 * Always import modules, not class or functions directly (Except for Qt because every class starts with "Q" so its procedence is obvious)
+```
 #For example: IDE Module (NINJA-IDE)
 from ninja_ide.gui import ide
 ide.start()  #Call a Function
@@ -44,3 +47,4 @@ w = QWidget()
 #Never:
 from ninja_ide.gui.ide import IDE
 instance = IDE()  #Wrong! Not very intuitive!
+```
