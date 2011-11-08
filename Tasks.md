@@ -28,6 +28,7 @@
 * ~~Validate Plugin consistence on loading~~
 * ~~Zip Plugin in a compatible way between OS~~
 * UI Designer
+* Allow plugin to customize the "Project Properties"
 
 ## Jose Cortes
 * ~~Count Code Lines~~
