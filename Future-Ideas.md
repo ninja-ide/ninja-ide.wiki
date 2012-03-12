@@ -1,14 +1,14 @@
 # Future Ideas
 
 This page contains a list of potential project ideas that we are keen to develop during Google Summer of Code 2012.
-We are always also interested in hearing any ideas for additional relevant ninja-related projects (although remember that to qualify for receiving GSoC funding from Google your project deliverables need to fit in to GSoC's 3-month project timescales!). If you have a suitable and interesting project, we'll always try and find the right resources to mentor it and support you. Please note - even if you aren't an eligible GSoC student, we are also always looking for general volunteers who are enthusiastic and interested in getting involved in NINJA-IDE.
+We are always also interested in hearing any ideas for additional relevant ninja-related projects (although remember that to qualify for receiving GSoC funding from Google your project deliverables need to fit in to GSoC's 3-month project timescales!). If you have a suitable and interesting project, we'll always try and find the right resources to mentor it and support you. Please note - even if you aren't an eligible GSoC student, we are also always looking for general volunteers who are enthusiastic and interested in getting involved with NINJA-IDE.
 
 For further questions or doubts, you can always find us in our IRC Channel: [#ninja-ide](http://webchat.freenode.net/?nick=Ninja.&channels=ninja-ide&uio=OT10cnVlJjExPTIzNg6b) (at Freenode) or through our [mailing list](http://groups.google.com/group/ninja-ide/topics)
 
 ## Project Ideas
 
 ### Graphical Debugger:
-Provide a way to debug Python projects, with the possibility to set breakpoints, check variables status, interact and change the values of the program variables during debug to test different situations and collect data that will help the developers to enhances their software. All of this combined with an intuitive UI that will help in the understanding of the tool.
+Provide a way to debug Python projects, with the possibility to set breakpoints, check variables status, interact and change the values of the program variables during debug to test different situations and collect data that will help the developers to enhance their software. All of this combined with an intuitive UI that will help in the understanding of the tool.
 
 ### Profiler:
 Build a tool to allow developers to measure, for example, the usage of memory, the usage of particular instructions, or frequency and duration of function calls, in order to provide relevant information that will help in improving the program performance and allow all kinds of optimizations.
