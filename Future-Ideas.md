@@ -37,3 +37,6 @@ We would like to provide some kind of integration with PyPi from the IDE itself,
 
 ### Versioning Tools:
 As any important IDE, the versioning tools are a really important part of any developer everyday work, and we would like to enhance the support in that area, providing new plugins for those revision control tools that we don't currently support, and to extend the features of the ones that we already have.
+
+### Write Test for NINJA-IDE:
+We have started to write unit test to be able to test the application and ensure that future changes won't affect the current funcionality, but NINJA-IDE has many lines of code and we are just starting with this. So, if you want to learn about testing, or you are happy knowing that your help will provide a way to check the sanity of new features, this is something that you will be happy to be involved!
