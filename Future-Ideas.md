@@ -24,7 +24,7 @@ We have already some contributors working in a Django Plugin for NINJA-IDE, but 
 Many people in the community have requested a UI Designer integrated with the IDE, and we would like to achieve this goal in order to provide a really complete software for the development of desktop application with graphical user interface. NINJA-IDE uses the Qt Framework for its UI, and we would like to explore the possibility of integrating the Qt Designer into NINJA-IDE or build some kind of generic ui designer if necessary.
 
 ### QSS Designer:
-This is a really interesting project, because it will allow the users of this tool to build beautiful and eye candy applications without the need to learn every Widget properties or stuff like that, but instead, to shape the colors, borders and characteristics of this objects in a really graphical way and obtain the Qt Style Sheet code resulting from that operations.
+This is a really interesting project, because it will allow the users of this tool to build beautiful and eye candy applications without the need to learn every Widget properties or stuff like that, but instead, to shape the colors, borders and characteristics of these objects in a really graphical way and obtain the Qt Style Sheet code resulting from that operations.
 
 ### Project Diagram:
 The idea behind this tool, is to provide a graphical representation of the project as a whole, and be able to zoom in and zoom out into the modules, to have a general perspective of the project and be able to interact which every part as if you were manipulating blocks to construct your software. Obviously this feature will need to provide some cool navigation features and make the manipulation operations to be as intuitive and user friendly as they can.
