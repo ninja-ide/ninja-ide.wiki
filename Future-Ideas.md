@@ -5,12 +5,6 @@ We are always also interested in hearing any ideas for additional relevant ninja
 
 For further questions or doubts, you can always find us in our IRC Channel: [#ninja-ide](http://webchat.freenode.net/?nick=Ninja.&channels=ninja-ide&uio=OT10cnVlJjExPTIzNg6b) (at Freenode) or through our [mailing list](http://groups.google.com/group/ninja-ide/topics)
 
-**Required Skills:**
-
-* Python.
-* PyQt.
-* And for the projects below, you will need different skills depending on the project (for example, if you want to be involved in the Web Frameworks project working with web2py, you will need to know about web2py).
-
 ## Project Ideas
 
 ### Graphical Debugger:
