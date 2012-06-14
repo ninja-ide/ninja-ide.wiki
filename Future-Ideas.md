@@ -1,7 +1,7 @@
 # Future Ideas
 
-This page contains a list of potential project ideas that we are keen to develop during Google Summer of Code 2012.
-We are always also interested in hearing any ideas for additional relevant ninja-related projects (although remember that to qualify for receiving GSoC funding from Google your project deliverables need to fit in to GSoC's 3-month project timescales!). If you have a suitable and interesting project, we'll always try and find the right resources to mentor it and support you. Please note - even if you aren't an eligible GSoC student, we are also always looking for general volunteers who are enthusiastic and interested in getting involved with NINJA-IDE.
+This page contains a list of potential project ideas.
+We are always also interested in hearing any ideas for additional relevant ninja-related projects, we are also always looking for general volunteers who are enthusiastic and interested in getting involved with NINJA-IDE.
 
 For further questions or doubts, you can always find us in our IRC Channel: [#ninja-ide](http://webchat.freenode.net/?nick=Ninja.&channels=ninja-ide&uio=OT10cnVlJjExPTIzNg6b) (at Freenode) or through our [mailing list](http://groups.google.com/group/ninja-ide/topics)
 
