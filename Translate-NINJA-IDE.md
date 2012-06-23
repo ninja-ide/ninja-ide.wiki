@@ -6,7 +6,10 @@ Translate NINJA-IDE to your language is really simple, you only need to edit the
   * Edit the translation dictionary with Qt Linguist
   * Send us the translated file to be included in NINJA-IDE or propose a branch with this, so everyone can enjoy NINJA-IDE in their native language right away!
 
-### Proposing a Branch with a Translation
+### In Summary:
+You just need to get "Qt Linguist", open the translation file there, write the proper string to be match for your language (the ui is really intuitive), and you are done!
+
+## Proposing a Branch with a Translation
 To propose a branch with the new translated file, you need to fork this repository:
 
 https://github.com/ninja-ide/ninja-ide-translations
