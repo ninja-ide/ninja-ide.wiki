@@ -13,7 +13,7 @@
 
 # Other possible features:
 
-- Feature without name like a intelligent checker??
+- Feature without name like an intelligent checker??
 - Code Diagram Generator
 
 # Important tasks 
