@@ -21,3 +21,4 @@
 
 * Documentation
 * Tests
+* Create a CheatSheet with shortcuts and features to download and to share in different places
