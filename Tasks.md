@@ -10,6 +10,7 @@
 * Show code unity abstractions.
 * Selections (blocks, multiple)
 * Comandator
+* Graphical Debugger
 
 # Other possible features:
 
