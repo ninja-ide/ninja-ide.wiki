@@ -15,9 +15,8 @@
 
 ***
 ### 4. System requirements for running NINJA:
-* Python >= 2.6 (Python 2.7 for installing it from the .deb package)
-* NINJA is NOT compatible with python 3
-* PyQt >= 4.6 (4.8 recommended). [download PyQT](http://www.riverbankcomputing.co.uk/software/pyqt/download)
+* Python >= 2.7
+* PyQt >= 4.8. [download PyQT](http://www.riverbankcomputing.co.uk/software/pyqt/download)
 * Operative system: Linux/X11, Mac OS X or Windows desktop operating systems
 
 ***
