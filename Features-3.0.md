@@ -1,5 +1,6 @@
 ### Features Proposed for NINJA-IDE 3.0 (Lawgiver)
 
+* **NEW ARCHITECTURE**
 * **Code Bubble**
 * **Debugger**
 * **Django Integration**
