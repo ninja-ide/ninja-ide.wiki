@@ -11,7 +11,7 @@
 * **Scope Abstraction**
 * **Undock/Redock Editor**
 * **Split Organizer**
-* **New Editors handler widget (DONE)**
+* New Editors handler widget (DONE)
 * **Working Filesystem Watcher**
 * **New Wizard (+Templates support)**
 * **Documentation**
