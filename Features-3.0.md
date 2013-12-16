@@ -21,5 +21,6 @@
 * **Code Completion Plugin Support**
 * **Migrate syntaxes to new Highlighting system**
 * **Support Syntax Highlighting composition between languages and plugins**
+* **Several performance improves regarding some functionalities**
 * _Smiley (Python Application Tracer)  [TBD: ??]_
 * _QML Game Design  [TBD: ??]_
