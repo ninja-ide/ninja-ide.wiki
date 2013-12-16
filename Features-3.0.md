@@ -10,7 +10,7 @@
 * **Multiple Cursor**
 * **Scope Abstraction**
 * **Undock/Redock Editor**
-* **Split Organizer**
+* **Split UI Guide**
 * New Editors handler widget (DONE)
 * **Working Filesystem Watcher**
 * **New Wizard (+Templates support)**
