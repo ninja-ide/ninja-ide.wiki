@@ -1,6 +1,6 @@
 ### Features Proposed for NINJA-IDE 3.0 (Lawgiver)
 
-* **NEW ARCHITECTURE**
+* NEW ARCHITECTURE
 * **Code Bubble**
 * **Debugger**
 * **Django Integration**
@@ -23,4 +23,3 @@
 * **Support Syntax Highlighting composition between languages and plugins**
 * **Several performance improves regarding some functionalities**
 * _Smiley (Python Application Tracer)  [TBD: ??]_
-* _QML Game Design  [TBD: ??]_
