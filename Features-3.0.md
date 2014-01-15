@@ -22,4 +22,5 @@
 * **Migrate syntaxes to new Highlighting system**
 * **Support Syntax Highlighting composition between languages and plugins**
 * **Several performance improves regarding some functionalities**
+* **Multipurpose Area**
 * _Smiley (Python Application Tracer)  [TBD: ??]_
