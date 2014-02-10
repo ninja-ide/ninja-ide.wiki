@@ -12,15 +12,15 @@
 * **Undock/Redock Editor**
 * **Split UI Guide**
 * New Editors handler widget (DONE)
-* **Working Filesystem Watcher**
+* Working Filesystem Watcher
 * **New Wizard (+Templates support)**
 * **Documentation**
 * **Detect Circular Imports**
-* **Multiple Editor Split**
+* Multiple Editor Split
 * **Improve Code Completion**
 * **Code Completion Plugin Support**
 * **Migrate syntaxes to new Highlighting system**
 * **Support Syntax Highlighting composition between languages and plugins**
-* **Several performance improves regarding some functionalities**
-* **Multipurpose Area**
+* Several performance improves regarding some functionalities
+* Multipurpose Area
 * _Smiley (Python Application Tracer)  [TBD: ??]_
