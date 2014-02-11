@@ -9,7 +9,7 @@
 * **IntelliSensei**
 * **Multiple Cursor**
 * **Scope Abstraction**
-* **Undock/Redock Editor**
+* Undock/Redock Editor
 * Split UI Guide
 * New Editors handler widget (DONE)
 * Working Filesystem Watcher
