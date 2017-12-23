@@ -1,1 +1,3 @@
-Test
+**Contributing**
+- How to contribute
+- Code Guidelines
