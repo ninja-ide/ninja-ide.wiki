@@ -1,6 +1,7 @@
 ### Git
 TODO
 
+### Coding
 - Do not put your name in the files you edit, the source code is made by all of us!
 - Respect margin at 79th character (PEP8).
 - Write CONSTANTS names in upper case.
