@@ -1,17 +1,15 @@
 ## Introducción
-Decidimos que la nueva versión de Ninja-IDE (3.0 Lawgiver) va a tener un sistema de configuraciones sin UI, es decir, queremos reemplazar el clásico widget de Preferencias, por un Editor, sip, como lo hace VS Code o Sublime Text :smile:.
+Decidimos que la nueva versión de Ninja-IDE (3.0 Lawgiver) va a tener un sistema de configuraciones "sin UI", es decir, queremos reemplazar el clásico widget de Preferencias, por un Editor, sip, como lo hace VS Code o Sublime Text :smile:.
 
 Si bien esto de pasar de una interfáz para las configuraciones a editar un texto podría ser más complicado para los usuarios, creo que se le recompensa con un sistema flexible.
  
 ## Due Time
 En un mes esto debería estar listo y testeado.
 
-## Cómo comenzamos?
-Ideas, comienzo yo escribiendo lo que se me pasa por la cabeza.
-
+## No se me ocurre un título
 ![](https://github.com/centaurialpha/centaurialpha.github.io/blob/master/img/Drawing%20(1).png)
 
-La idea es que el editor de la izquierda esté en modo **read only** y tenga cargadas las configuraciones por default, el editor de la derecha debería estar vacío y el usuario *pisaría* las configuraciones por default. Al momento de guardar, de alguna manera se tiene que sobreescribir las configuraciones en memoria y avisar al IDE qué configuraciones han cambiado y actualizar.
+La idea es que el editor de la izquierda esté en modo **read only** y tenga cargadas las configuraciones por default, el editor de la derecha debería estar vacío y el usuario *pisaría* las configuraciones por default. Al momento de guardar, un objeto debería tomar el texto del editor y fijarse qué configuraciones han sido sobreescritas y actualizar las settings en memoria (un dict?).
 
 Además... los editores deben tener features para texto JSON:
 - Code Folding
@@ -33,7 +31,7 @@ Más o menos eso sería lo mínimo quizás lo que queremos desde el punto de vis
 Cómo caraj#* hacemos funcionar esto?
 Bueno, a tirar ideas, dejo las mías:
 
-Me imagino un objeto `ConfigurationModel` que se va a encargar de tomar la data por default (un json) y parsear, parsear por que quizás el json no solo tenga información de las configuraciones y sus values, sino tambien puede tener más metadata, por ejemplo:
+Me imagino un objeto `ConfigurationModel` que se va a encargar de tomar la data por default (un json) y parsear, parsear por que quizá el json no solo tenga información de las configuraciones y sus values, sino tambien puede tener más metadata, por ejemplo:
 
 ```json
 {
@@ -62,6 +60,12 @@ tab_size = config_service.get_value("editor.tab_size")
 .
 config_service.set_value("editor.cursor_width", 10)
 ```
-
+----
+```python
+import time
+while True:
+    time.sleep(5)
+    print("Página en construcción...")
+```
 ## Material de estudio
 [VS Code](https://github.com/Microsoft/vscode/tree/master/src/vs/platform/configuration), no entiendo mucho TypeScript pero estoy seguro que con Python sale más lindo :ok_hand: 
