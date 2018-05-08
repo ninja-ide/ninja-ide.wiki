@@ -62,3 +62,6 @@ tab_size = config_service.get_value("editor.tab_size")
 .
 config_service.set_value("editor.cursor_width", 10)
 ```
+
+## Material de estudio
+[VS Code](https://github.com/Microsoft/vscode/tree/master/src/vs/platform/configuration), no entiendo mucho TypeScript pero estoy seguro que con Python sale más lindo :ok_hand: 
