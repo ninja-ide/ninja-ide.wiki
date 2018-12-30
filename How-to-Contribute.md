@@ -15,20 +15,18 @@ git clone https://github.com/ninja-ide/ninja-ide.git
 #### Requirements
 
 - [Python](https://www.python.org/downloads/) 3 (version 2.x is **not** supported)
-- [PyQt5](https://riverbankcomputing.com/software/pyqt/intro) >= 5.7 (previous versions were not tested)
-- QtQuick module
-- Qt Quick 2 QML module
+- [PySide2](https://wiki.qt.io/Qt_for_Python)
 
-#### Installing requirements on Linux
-##### Debian/Ubuntu and derivates
+#### Installing on any OS
+
 ```bash
-sudo apt install python3-pyqt5 python3-pyqt5.qtquick qml-module-qtquick2
+pip install pyside2
 ```
 
 #### Run
 Execute NINJA-IDE and logging in *debug* level:
 ```bash
-python3 ninja-ide.py --loglevel 'DEBUG'
+python ninja-ide.py --loglevel=debug
 ```
 ## Work Branches
 Even if you have push rights on the ninja-ide/ninja-ide repository, you should create a personal fork and create feature branches there when you need them. This keeps the main repository clean and your personal workflow cruft out of sight.
