@@ -26,6 +26,6 @@ label_batman = QLabel(translations.TR_MY_TEXT)
 ```python
 class Editor(QPlainTextEdit):
     cursorPositionChanged = pyqtSignal(int, int)
-    fontChanged = pyqtSignal("QString")
-    highlightCheckerUpdated = pyqtSignal("PyQt_PyObject")
+    fontChanged = pyqtSignal(str)
+    highlightCheckerUpdated = pyqtSignal(object)
 ```
