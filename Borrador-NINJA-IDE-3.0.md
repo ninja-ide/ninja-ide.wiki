@@ -24,3 +24,6 @@ En esta nueva versión, estamos aprovechando `QML` para mejorar la UI, debemos d
 
 - Como propiedad: `setContextProperty("theme", qml_dict_colors)`.
 - Hacer uso de `SystemPalette`.
+
+## Flujo de inicialización
+*ToDo:* Algún diagrama mostrando los pasos detalladamente desde la ejecución de ninja hasta la inicialización de todo lo relacionado al tema de colores.
