@@ -51,7 +51,7 @@ You can execute with more verbosity using the `-v` argument:
 ```
 
 ### Running tests
-When making changes to the Ninja-IDE source code, it is good practice to run the set of style tests:
+When making changes to the Ninja-IDE source code, it is good practice to run the test suit:
 
 ```
 (ninja-ide)$ make tests
