@@ -70,6 +70,18 @@ Or both in one command:
 (ninja-ide)$ make lint
 ```
 
+:tada: You are now ready to contribute to the Ninja-IDE code :tada: 
+
+## Last words
+Please, in order to maintain order and speed up the review, follow the following rules to the letter before submitting a Pull Request.
+- Always create a branch from `develop`. For example:
+```
+(develop) $ git checkout -b feature/my-awesome-feature
+```
+
+- Whenever possible, write commit messages according to [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/).
+- If your pull request contains multiple commits, use `git squash` to squash them into one.
+
 ## Work Branches
 Even if you have push rights on the ninja-ide/ninja-ide repository, you should create a personal fork and create feature branches there when you need them. This keeps the main repository clean and your personal workflow cruft out of sight.
 
